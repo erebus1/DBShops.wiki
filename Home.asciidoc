@@ -1,5 +1,5 @@
 Welcome to the DBShops wiki!
 
 
-DB
+DB\n
 image::https://github.com/erebus1/DBShops/blob/master/images/DBdiagram.png[db diagram]
