@@ -1,7 +1,6 @@
 # Diagrams
 
 
-ER
 [ER Diagram](https://github.com/erebus1/DBShops/blob/master/images/ERdiagram.pdf)
 
 DB
